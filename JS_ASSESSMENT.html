@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment</title>
+</head>
+<body>
+
+    <h1>Question 1 — Data Types & Variables</h1>
+    <hr>
+
+    <script>
+
+        let name="Prathamesh"
+        console.log(name)
+
+        const age ="20"
+        console.log(age)
+
+        let isDeveloper = true
+        console.log(isDeveloper)
+
+    </script>
+
+    <h1>Question 2 — Even or Odd</h1>
+    <hr>
+    <script>
+        let num=99;
+        if(num % 2 ==0){
+            console.log("even");
+        } else{
+            console.log("odd");
+        }
+    </script>
+
+    <h1>Question 3 — Positive, Negative, or Zero</h1>
+    <hr>
+
+    <script>
+        
+        let Num =+prompt("enter a number");
+        if(num>0){        
+        document.write(`number is positive`)        
+        }  
+        else if(num<0){ 
+        document.write(`number is negative`)
+        }  
+        else{ 
+        document.write(zero)
+        }
+    </script>
+
+    <h1>Question 4 — Largest Number</h1>
+    <hr>
+
+    <script>
+
+        let a=1;
+        let b=2;
+        let c=3;
+
+        if (a>b && a>c){
+            console.log(a +"is largest ");
+        }
+        else if (b>a && b>c){
+            console.log(b +"is largest ");      
+        }
+        else{
+            console.log(c +" is largest ");
+        }
+
+    </script>
+
+    <h1>Question 5 — Print 1 to 100</h1>
+    <hr>
+    <script>
+
+        for (let i=1; i<=100; i++ ){
+            console.log(i);
+        }
+    </script>
+
+    <h1>Question 6 — Print Even Numbers</h1>
+    <hr>
+     
+    <script>
+
+        for (let i=1; i<=50; i++) {
+            if (i% 2==0) {
+                console.log(i);
+            }
+        }
+    </script>
+
+    <h1>Question 7 — Multiplication Table</h1>
+    <hr>
+
+    <script>
+
+        let table = 4;
+
+        for(let i = 1; i <= 10; i++) {
+            console.log(table + " x " + i + " = " + (table * i));
+        }
+
+    </script>
+
+    <h1>Question 8 — Sum of Numbers</h1>
+    <hr>
+
+    <script>
+
+        let sum= 0;
+        for (let i=1; i<=50; i++) {
+            sum = sum + i;
+        }
+        console.log("sum=",sum);
+        
+    </script>
+
+    <h1>Question 9 — Function for Addition</h1>
+    <hr>
+
+    <script>
+        function Add (a,b) {
+            return a+b;
+        }
+        console.log(Add(11,15));
+    </script>
+
+    <h1>Question 10 — Function for Square</h1>
+    <hr>
+
+    <script>
+
+        function square(num ) {
+            return num * num ;
+        }
+        console.log(square(55));
+
+    </script>
+
+    <h1>Question 11 — Grade System</h1>
+    <hr>
+
+    <script>
+        let marks=+prompt("enter your marks")
+        function grade(){
+
+        if (mark>=90){
+            console.log("grade A");
+        }
+        else if (marks >= 75){
+            console.log("grade B");
+        }
+        else if (marks >= 50){
+            console.log("grade C");
+        }
+        else{
+            console.log("fail");
+        }
+
+    }
+    </script>
+
+    <h1>Question 12 — Calculator Function</h1>
+    <hr>
+
+    <script>
+        function Calculator(a, b, operator) {
+
+        if (operator == "+") {
+            return a + b;
+        }
+        else if (operator == "-") {
+            return a - b;
+        }
+        else if (operator == "*") {
+            return a * b;
+        }
+        else if (operator == "/") {
+            return a / b;
+        }
+        else {
+            return "Invalid Operator";
+        }
+        }
+
+        console.log(Calculator(10, 5, "+")); // 15
+        console.log(Calculator(10, 5, "-")); // 5
+        console.log(Calculator(10, 5, "*")); // 50
+        console.log(Calculator(10, 5, "/")); // 2
+    </script>
+
+    <h1>Question 13 — Reverse Numbers</h1>
+    <hr>
+
+    <script>
+        for(let i= 20; i>=1; i--) {
+            console.log(i);
+        }
+    </script>
+
+    <h1>Question 14 — Divisible by 3 and 5</h1>
+    <hr>
+
+    <script>
+        let Number = 10;
+        if (Number %3=== 0 && Number% 5=== 0 ) {
+            console.log("Divisible by 3 and 5");
+
+        }else {
+            console.log("not divisible by 3and 5");
+        }
+    </script>
+
+    <h1>Question 15 — Login Validation</h1>
+    <hr>
+
+    <script>
+        let username = "admin";
+        let password = "1234";
+
+        if (username === "admin" && password === "1234") {
+            console.log("Login Successful");
+        }
+        else {
+            console.log("Invalid Credentials");
+        }
+    </script>
+
+    
+</body>
+</html>
