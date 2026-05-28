@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    
+    <h1>1.Which keyword is used to create a function in JavaScript?</h1>
+    <h4> Ans- B.Function</h4>
+    <hr>
+
+    <h1>2.What is the otput</h1>
+    <h4>Ans- B.Hello</h4>
+    <hr>
+
+    <h1>3.What is called when we pass values into a function?</h1>
+    <h4>Ans- c.Argument</h4>
+    <hr>
+
+    <h1>4.Which function type has no name?</h1>
+    <h4> Ans-c.Anonymous Function</h4>
+    <hr>
+
+    <h1>5.Which symbol is used in Arrow Functions?</h1>
+    <h4>Ans-a =></h4>
+    <hr>
+
+    <h1>6. What will this function return?</h1>
+    <h4>Ans-b.5</h4>
+    <hr>
+
+    <h1>7. What is the output?</h1>
+    <h4>Ans-b.IIFE</h4>
+    <script>
+        (function(){
+        console.log("IIFE");
+        })();
+    </script>
+    <hr>
+
+    <h1>8. A function passed inside another function is called:</h1>
+    <h4> Ans-b.Callback Function</h4>
+    <hr>
+
+    <h1>9. Which function can be stored inside a variable?</h1>
+    <h4>Ans-a.Function Expression</h4>
+    <hr>
+
+    <h1>10. What is the output?</h1>
+    <h4>Ans-b.object</h4>
+    <script>
+        console.log(typeof []);
+    </script>
+    <hr>
+
+    <h1>Section B</h1>
+    <hr>
+
+    
+    <script>
+        // 1.
+        function greet(name){
+        console.log("Hello " + name);
+        }
+
+        greet("Pratik");
+        //Ans- Hello pratik
+
+        //2.
+        const add = (a,b) => a+b;
+
+        console.log(add(10,20));
+        //Ans- 30
+
+
+        //3.
+        function test(){
+        return "JavaScript";
+        }
+
+        console.log(test());
+        //Ans-Javascript
+
+        //4.
+        function show(){
+        console.log("Frontend");
+        }
+
+        show();
+        show();
+        //Ans-Frontend / Frontend
+
+
+        //5.
+        console.log(typeof null);
+        console.log(typeof 100);
+        console.log(typeof true);
+        //Ans- Object/Number/Boolean
+
+    </script>
+
+    <h1>Section C — Identify Data Types </h1>
+    <hr>
+
+    <h3>
+        1.string <br>
+        2.Number <br>
+        3.Boolean <br>
+        4.undefined <br>
+        5.Object <br>
+    </h3>
+    <hr>
+
+    <h1>Section D — Write Functions </h1>
+    <hr>
+
+    
+    <script>
+        //1.
+        function print() {
+            console.log("Welcome to JavaScript");
+        }
+
+        print();
+
+        //2.
+        function Add(a, b) {
+        return a + b;
+        }
+        console.log(Add(10, 20));
+
+        //3.
+        function checkNumber(num) {
+            if (num % 2 === 0) {
+                console.log("Even Number");
+            } else {
+                console.log("Odd Number");
+            }
+        }
+
+        checkNumber(2);
+
+        //4. Write an arrow function to multiply two numbers.
+
+
+
+        //5.
+        function table(num) {
+            for (let i = 1; i <= 10; i++) {
+                console.log(num + " x " + i + " = " + (num * i));
+            }
+        }
+        table(55);
+
+        //6. Write a function to calculate square of a number.
+
+
+        //7. Write a callback function example.
+
+    </script>
+
+    <h1>Section E — Find Errors </h1>
+    <hr>
+
+    <script>
+        //1.
+        // function demo {
+        //     console.log("Hello");
+        // }
+           //Ans- Unexpected token '{'
+
+        function demo() {
+            console.log("Hello");
+        }
+        demo();
+
+        //2.
+        const sum = (a,b)
+        return a+b;
+
+        //3.
+        
+        // function test(a,b){
+        // console.log(a+b)
+        // Find the missing part.
+
+        // Ans- to close curly btacket } 
+
+    </script>
+
+    <h1>Section F — Practical Coding </h1>
+    <hr>
+
+    <script>
+        //1. Employee Salary Calculator Function
+
+        //2. Student Result Function
+
+        function result(marks) {
+            if (marks > 35) {
+                console.log("Pass");
+            } else {
+                console.log("Fail");
+            }
+        }
+        result(84);
+
+        //3. Mobile OTP Function
+
+        function sendOTP() {
+            let otp = 8421;
+            console.log("Your OTP is: " + otp);
+        }
+
+        sendOTP();
+
+        //4.
+
+        function greet(name = "Guest") {
+            console.log("Hello " + name);
+        }
+        greet("Prathamesh"); 
+        greet(); 
+        
+        //5.
+        (function () {
+            console.log("Application Started");
+        })();
+
+    </script>
+
+    
+</body>
+</html>
